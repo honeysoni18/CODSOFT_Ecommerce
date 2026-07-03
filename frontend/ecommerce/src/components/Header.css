@@ -1,0 +1,17 @@
+/* --- Dropdown menu styling for dark navbar --- */
+.dropdown-menu {
+  background-color: #212529 !important; /* dark gray background */
+  border: none !important;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.3);
+}
+
+.dropdown-item {
+  color: #ffffff !important; /* white text */
+  font-weight: 500;
+  transition: background-color 0.2s ease;
+}
+
+.dropdown-item:hover {
+  background-color: #2575fc !important; /* blue hover color */
+  color: #ffffff !important;
+}
